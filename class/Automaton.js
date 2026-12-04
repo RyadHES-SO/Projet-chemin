@@ -2,8 +2,8 @@
 // Dans ce projet : 1 = cellule LIBRE, 0 = MUR.
 import Vector2D from './Vector2D.js';
 
-const FREE_COLOR = '#d9d9d9';                // cellule libre : gris clair
-const WALL_COLOR = '#000000';                // mur : noir
+const FREE_COLOR = '#81c691';                // cellule libre
+const WALL_COLOR = '#404040';                // montagne
 const GRID_COLOR = 'rgba(0, 0, 0, 0.15)';    // quadrillage discret
 
 export default class Automaton {

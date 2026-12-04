@@ -6,7 +6,7 @@ import PathFollower from './PathFollower.js';
 import { createCaveTerrain } from './terrainGenerator.js';
 
 const CELL_SIZE = 20;                  // taille d'une cellule en pixels
-const REACHABLE_COLOR = '#2ecc71';     // destination atteignable : vert
+const REACHABLE_COLOR = '#3012c6';     // destination atteignable : vert
 const UNREACHABLE_COLOR = '#e74c3c';   // destination inaccessible : rouge
 
 export default class Game {
